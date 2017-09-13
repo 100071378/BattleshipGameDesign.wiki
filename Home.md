@@ -8,7 +8,7 @@ The objective of this game is to be the first who sink all 5 of your opponent's 
 
 # Game screens and flow
 ***
-
+_![](wiki/Untitled-1.jpg)_
 
 # User Interface
 ***
