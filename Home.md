@@ -25,3 +25,9 @@ When all holes on a ship have been filled with red pegs, the player have to anno
 
 # Asset
 ***
+The following below are the asset that require in battleship:
+1) both maps for ownself and opponents
+2) an opening soundtrack for the game
+3) the "bomb" sound effect when the ship is hit
+4) the ships clipart
+5) red and white pegs  
