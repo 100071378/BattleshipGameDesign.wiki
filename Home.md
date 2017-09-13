@@ -15,7 +15,13 @@ _![](wiki/Untitled-1.jpg)_
 
 # Gameplay
 ***
+The Battleship board ship have 2 different game play stages which is preparation and in-game stage.
+Preparation of the game
+There should be two different players that have their own game target that is facing away from each other. The player should not be able to see your opponent’s hidden fleet. Next, the player should hide all the ships secretly somewhere on their target map. Each ship must be pushed through the holes on the ocean grid by using the pegs on the ship. All holes on the ships must align over the holes of the ocean board. The ship can be only locate horizontally and vertically but not diagonally on your ocean. When all ships have been placed on the map and each player announces that they are ready to start the game, the game begins. Changing position of the ships during the game is prohibited.
 
+During the game 
+Each player has to calls out one coordinate show on the map each turn in attempt to hit one of their opponent’s ships. To “hit” one of the opponent’s ships, player must call out a letter and a number of where you guess the opponent's ships is located, for example "location 9C". When a "shot" is made, the opponent must immediately respond to the shot by calling out “hit” or “miss.” If one of the ships gets hit, place a red peg over the hole location on your ships that was called out. If the shot made succeed hit an opponent, mark a red peg as an indicator or a white peg when you miss the target on your target grid located on the lid or the vertical divider between you and your opponent. This will help you to keep track of your hits and misses during the game.
+When all holes on a ship have been filled with red pegs, the player have to announce which ship has sunk. The Battleship rules on successfully sinking a ship are as follows: Carrier – 5 hits, Battleship – 4 hits, Cruiser – 3 hits, Submarine – 3 hits, Destroyer – 2 hits. Cheating is prohibited if the player does not announce the sunken ship although it is already sank or even give the wrong information to another player as in announce the shot is missed although it has been hit.
 
 # Asset
 ***
