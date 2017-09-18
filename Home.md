@@ -3,7 +3,15 @@ This is my Pass Tasks 3.1 team
 ![](wiki/title.PNG)
 # Overview of the gameplay
 ***
-Battleship is a board game for two players who try to guess the location of the ships of each player hides on a grid that is prevent seeing from another opponent. Both player will take turns calling out a row and column on the other player's grid in an attempt to name a square that contains opponent's ship. The become the winner of this game, a player must be the first who sink all 5 of your opponent's ship.
+## Brief Description
+Battleship is a board game for two players with grid system layout which is labelled with coordinates. Each player places their ships on their own grid layout and both player will take turns calling out a coordinate on the other player's grid in an attempt to identify/hit a square that contains opponent's ship.To become the winner of this game, a player must be the first to sink all 5 of his opponent's ship.
+
+## Target Platform
+The target platform for this game would be PC
+
+## Visual Style & Audio Style
+A minimalistic and simple Visuals are aimed to be used for the ease of gameplay
+An appropriate game sound of Battleships are aimed to be used to provide somewhat realistic gameplay experience
 
 # Game screens and flow
 ***
