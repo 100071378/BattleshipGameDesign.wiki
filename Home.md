@@ -14,7 +14,8 @@ An appropriate game sound of Battleships are aimed to be used to provide somewha
 
 # Game screens and flow
 ***
-_![](wiki/Untitled-1.jpg)_
+_![](wiki/screenflow.jpg)_
+
 At the start of the game there will be an intro/splash screen with the image of the battleship and the title as an animation while 'WW2' music is playing on the background. Later then players are asked to click 'Start' in order to proceed to the Main Menu.
 
 Main Menu layout:
