@@ -15,7 +15,12 @@ An appropriate game sound of Battleships are aimed to be used to provide somewha
 # Game screens and flow
 ***
 _![](wiki/Untitled-1.jpg)_
+At the start of the game there will be an intro/splash screen with the image of the battleship and the title as an animation while 'WW2' music is playing on the background. Later then players are asked to click 'Start' in order to proceed to the Main Menu.
 
+Main Menu layout:
+* New game (begins a new game)
+* Settings (opens settings menu)
+* * Settings menu has the option to edit 'SFX Volume' and 'Background Music Volume' in which both has a volume sliding bar. We planned to include a setting option for the resolution too if our knowledge gap is not too far. Settings menu also has a 'Back' button to navigate to Main Menu.
 # User Interface
 ***
 
