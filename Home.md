@@ -49,6 +49,9 @@ In the early design the main game interface consists of two sections. Player's S
 
 At the sides of the grid layout there is a panel that will indicate the status of each player's ship. It shows which ship is operational and which got destroyed.
 
+Below is the prototype of the User Interface. Final UI is expected to be released after extensive design research and tweaks.
+
+
 # Gameplay
 ***
 The Battleship board ship have 2 different game play stages which is preparation and in-game stage.
