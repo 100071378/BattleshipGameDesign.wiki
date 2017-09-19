@@ -21,6 +21,22 @@ Main Menu layout:
 * New game (begins a new game)
 * Settings (opens settings menu)
   * Settings menu has the option to edit 'SFX Volume' and 'Background Music Volume' in which both has a volume sliding bar. We planned to include a setting option for the resolution too if our knowledge gap is not too far. Settings menu also has a 'Back' button to navigate to Main Menu.
+* High Score (display best 5 high scores)
+  * 'Back' button is included in High Score page to navigate back to Main Menu
+* How to Play (opens 'How to Play' screen)
+  * How to Play screen has a set of instruction in text format to inform player about the game-play of Battleship. A 'Back' button is also added in to navigate back to Main Menu.
+* Exit (to end the program)
+
+In the midst of a game-play should a player ever choose to pause the game, a pause button can be found on the top left corner of the game screen. When clicked a pause menu will pop-up.
+
+Pause Menu layout:
+* Resume (continues the game-play)
+* Settings (opens up the settings menu)
+* How to Play (opens up 'How to Play' screen )
+* Quit (exits the game and goes to Main Menu)
+
+Upon completion of the game, player is shown a notification to inform whether he won or lose (considering special animation). The player is then redirected to the High Score screen or the Main Menu screen depending on the victory of lost of the game by the player.
+
 # User Interface
 ***
 
