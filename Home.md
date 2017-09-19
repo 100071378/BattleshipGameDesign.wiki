@@ -1,5 +1,4 @@
 # Team and Title Details
-***
 ![](wiki/title.PNG)
 # Overview of the gameplay
 ***
