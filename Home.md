@@ -42,7 +42,6 @@ Upon completion of the game, player is shown a notification to inform whether he
 ***
 ### The Intro/Splash Screen
 ![](wiki/introscreen.jpg)
-
 Above is the screen that appears when the game is executed.
 
 In the early design the main game interface consists of two sections. Player's Side and Player's Enemy Side. Each side has a matrix styles grids in which players can deploy their ships during the 'Prep session' of the game. Each of the grids have certain coordinates and the coordinates are labelled around the grid. Players can mark and shoot the specific grid box using coordinates as reference (Each player cannot see their enemy's ships).
@@ -50,7 +49,7 @@ In the early design the main game interface consists of two sections. Player's S
 At the sides of the grid layout there is a panel that will indicate the status of each player's ship. It shows which ship is operational and which got destroyed.
 
 Below is the prototype of the User Interface. Final UI is expected to be released after extensive design research and tweaks.
-
+![](wiki/protoui.jpg)
 
 # Gameplay
 ***
