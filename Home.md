@@ -20,7 +20,7 @@ At the start of the game there will be an intro/splash screen with the image of 
 Main Menu layout:
 * New game (begins a new game)
 * Settings (opens settings menu)
-* * Settings menu has the option to edit 'SFX Volume' and 'Background Music Volume' in which both has a volume sliding bar. We planned to include a setting option for the resolution too if our knowledge gap is not too far. Settings menu also has a 'Back' button to navigate to Main Menu.
+  * Settings menu has the option to edit 'SFX Volume' and 'Background Music Volume' in which both has a volume sliding bar. We planned to include a setting option for the resolution too if our knowledge gap is not too far. Settings menu also has a 'Back' button to navigate to Main Menu.
 # User Interface
 ***
 
