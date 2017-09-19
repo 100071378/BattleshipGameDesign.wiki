@@ -40,7 +40,7 @@ Upon completion of the game, player is shown a notification to inform whether he
 
 # User Interface
 ***
-
+![](wiki/introscreen.jpg)
 
 # Gameplay
 ***
